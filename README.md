@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm BryanBison 🍵
 
-<!--
-**BryanBison/BryanBison** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer. Less talk, more commits.
 
-Here are some ideas to get you started:
+I'm a software developer. Creating with code. Writing from United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 📍 Based in United States
+- 🌱 Learning French and Hindi
+- 🗣️ Speaks English
+
+## Things I'm into
+
+- CSS
+- developer tooling
+- web performance
+
+## Things I build with
+
+- HTML & CSS
+- Java & Kotlin
+- Python & Django
+- Julia
+- Kotlin & Android
+- Haskell
+- Swift
+
+## Languages
+
+- Native Vietnamese, learning Romanian
+
+_Always happy to talk shop._
